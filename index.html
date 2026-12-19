@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Marketplace</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+
+
+
+
+
+
+
+</head>
+<body>
+
+
+
+
+  <header class="topo">
+    <h1>🛒 <strong> SETUP STORE</strong> </h1>
+    <p>Os melhores acessórios para o seu espaço, seu setup, sua tecnologia.</p>
+  </header>
+
+
+
+<section class="apresentacao">
+    <span class="etiqueta">TECNOLOGIA E ACESSÓRIOS</span>
+
+    <h2>Monte o setup que combina com você.</h2>
+
+    <p>
+        Encontre periféricos e acessórios
+        para elevar sua experiência.
+    </p>
+</section>
+
+
+  <main class="layout">
+    <section id="vitrine" class="vitrine" aria-label="Catálogo de produtos"></section>
+
+
+
+
+    <aside id="carrinho" class="carrinho" aria-label="Carrinho de compras">
+      <h2>Seu Carrinho</h2>
+
+
+      <div id="itens-carrinho" class="itens-carrinho"></div>
+
+
+
+      <p class="total">Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+
+
+      <p id="msg-carrinho" class="feedback" role="status"></p>
+
+
+      <button id="btn-finalizar" class="btn btn-principal" type="button">Finalizar Compra</button>
+    </aside>
+
+
+
+    <section id="checkout" class="checkout" aria-label="Checkout" hidden>
+      <article class="checkout-caixa">
+
+
+        <h2>Checkout</h2>
+
+        <p class="resumo">Valor total a pagar: <strong id="checkout-total">R$ 0,00</strong></p>
+
+        <form id="form-checkout" novalidate>
+          <label for="input-cep">CEP</label>
+
+
+
+
+
+          <div class="linha-cep">
+            <input id="input-cep" type="text" inputmode="numeric" maxlength="9" placeholder="00000-000" 
+            autocomplete="postal-code">
+            <button id="btn-buscar-cep" class="btn" type="button">Buscar CEP</button>
+          </div>
+
+
+
+
+
+
+          <p id="msg-cep" class="feedback" role="status"></p>
+
+          <label for="input-rua">Logradouro (Rua)</label>
+          <input id="input-rua" type="text" required>
+
+          <label for="input-bairro">Bairro</label>
+          <input id="input-bairro" type="text" required>
+
+          <label for="input-cidade">Cidade/UF</label>
+          <input id="input-cidade" type="text" required>
+
+          <label for="input-numero">Número</label>
+          <input id="input-numero" type="text" required>
+
+
+
+
+
+
+
+          <div class="acoes">
+            <button id="btn-cancelar" class="btn" type="button">Voltar</button>
+            <button id="btn-confirmar" class="btn btn-principal" type="submit">Confirmar Pedido</button>
+          </div>
+
+
+
+          <p id="msg-form" class="feedback" role="alert"></p>
+        </form>
+      </article>
+    </section>
+
+    <section id="confirmacao" class="confirmacao" aria-live="polite" hidden></section>
+
+
+
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto Mini Marketplace — HTML, CSS e JavaScript</p>
+  </footer>
+</body>
+</html>
