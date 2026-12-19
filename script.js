@@ -233,6 +233,7 @@ function confirmarPedido(event) {
   confirmacao.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
+
 // ===== Eventos e inicialização =====
 btnFinalizar.addEventListener("click", abrirCheckout);
 btnCancelar.addEventListener("click", fecharCheckout);
